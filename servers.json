@@ -1,0 +1,20 @@
+[
+    {
+      "color": "DC143C",
+      "dopname": "(X2)",
+      "maxonline": 1000,
+      "name": "Mocsow",
+      "online": 5,
+      "ip": "87.228.56.24",
+      "port": 1133
+    },
+    {
+      "color": "FFFFFF",
+      "dopname": "(X2)",
+      "maxonline": 1000,
+      "name": "TEST",
+      "online": 8,
+      "ip": "87.228.56.24",
+      "port": 1133
+    }
+]
